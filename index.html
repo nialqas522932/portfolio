@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Saqlain | Software Engineer</title>
+  <meta name="description" content="Portfolio of Muhammad Saqlain, Software Engineer and Software Engineering student at UET Taxila.">
+
+  <!-- Bootstrap 5 and Bootstrap Icons (bundled in vendor/); Google Fonts optional, falls back to system fonts -->
+  <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-xl fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><span class="brand-mark">MS</span> Muhammad Saqlain</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Awards</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light or dark theme">
+              <i class="bi bi-sun-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7 order-1 order-lg-1">
+          <p class="eyebrow reveal"><span class="dot"></span> Open to jobs and freelance projects</p>
+          <p class="hero-greeting reveal">Hi, I'm <strong>Muhammad Saqlain</strong></p>
+          <h1 class="hero-title reveal">Software <span class="accent">Engineer</span></h1>
+          <p class="hero-text reveal">
+            I build clean, fast interfaces with React, TypeScript and Tailwind CSS, and back them with Python.
+            I'm a Software Engineering student at UET Taxila, Pakistan.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-accent btn-lg">View My Work</a>
+            <a href="https://muhammadsaqlain.vercel.app/cv/Muhammad-Saqlain-CV.pdf" class="btn btn-outline-accent btn-lg" target="_blank" rel="noopener noreferrer">Download CV</a>
+          </div>
+          <div class="hero-socials reveal" aria-label="Social profiles">
+            <a href="https://github.com/nialqas5229" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a>
+            <a href="https://www.linkedin.com/in/muhammad-saqlain" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+            <a href="https://leetcode.com/u/nialqas5229/" target="_blank" rel="noopener noreferrer"><i class="bi bi-code-slash" aria-hidden="true"></i>LeetCode</a>
+            <a href="https://medium.com/@muhammadsaqlain522932" target="_blank" rel="noopener noreferrer"><i class="bi bi-medium" aria-hidden="true"></i>Medium</a>
+          </div>
+        </div>
+        <div class="col-lg-5 order-2 order-lg-2 text-center">
+          <div class="photo-frame reveal">
+            <img src="images/my_photo.png" alt="Muhammad Saqlain" id="profilePhoto">
+            <span class="tech-tag tech-tag-react">React</span>
+            <span class="tech-tag tech-tag-typescript">TypeScript</span>
+            <span class="tech-tag tech-tag-tailwind">Tailwind CSS</span>
+            <span class="tech-tag tech-tag-python">Python</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll to About"><i class="bi bi-chevron-double-down"></i></a>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">01 / About</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="row gy-4">
+        <div class="col-lg-7 reveal">
+          <p class="lead-text">
+            I'm a Software Engineering student with a genuine interest in software development,
+            modern web technologies and programming. I like building practical solutions that
+            solve real-world problems, and I enjoy picking up new tools along the way.
+          </p>
+          <p>
+            My work spans frontend interfaces, Python development and database-backed applications,
+            as well as Android apps built with Kotlin. Alongside my studies I take part in
+            volunteering, event organizing and student leadership, which keeps me grounded in
+            teamwork and communication as much as in code.
+          </p>
+        </div>
+        <div class="col-lg-5 reveal">
+          <div class="card-glass">
+            <h3 class="card-title-sm">Areas of Interest</h3>
+            <ul class="chip-list">
+              <li><i class="bi bi-window-stack"></i> Frontend Development</li>
+              <li><i class="bi bi-diagram-3"></i> Software Engineering</li>
+              <li><i class="bi bi-layers"></i> Full-Stack Development</li>
+              <li><i class="bi bi-filetype-py"></i> Python Development</li>
+              <li><i class="bi bi-database"></i> Database Management</li>
+              <li><i class="bi bi-phone"></i> Android Development</li>
+              <li><i class="bi bi-puzzle"></i> Problem Solving</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">02 / Education</span>
+        <h2>Education</h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-9 reveal">
+          <div class="card-glass edu-card">
+            <div class="edu-icon"><i class="bi bi-mortarboard-fill"></i></div>
+            <div>
+              <h3>BS Software Engineering</h3>
+              <p class="edu-uni">University of Engineering and Technology (UET), Taxila, Pakistan</p>
+              <div class="edu-meta">
+                <span><i class="bi bi-calendar3"></i> 8 October 2024 – Present</span>
+                <span><i class="bi bi-book"></i> Currently in 5th Semester</span>
+                <span><i class="bi bi-bar-chart-fill"></i> CGPA: 3.14 / 4.00</span>
+              </div>
+              <p>Currently pursuing Software Engineering with a focus on programming, software development, databases, and practical projects.</p>
+              <div class="progress cgpa" role="progressbar" aria-label="CGPA" aria-valuenow="3.14" aria-valuemin="0" aria-valuemax="4">
+                <div class="progress-bar" data-width="78.5"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-9 reveal">
+          <div class="card-glass edu-card">
+            <div class="edu-icon"><i class="bi bi-mortarboard-fill"></i></div>
+            <div>
+              <h3>FSc Pre-Engineering</h3>
+              <p class="edu-uni">Public School and College, Skardu</p>
+              <div class="edu-meta">
+                <span><i class="bi bi-calendar3"></i> 28 June 2024</span>
+                <span><i class="bi bi-award"></i> Grade: A+</span>
+                <span><i class="bi bi-trophy"></i> 1st Position in Class</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-9 reveal">
+          <div class="card-glass edu-card">
+            <div class="edu-icon"><i class="bi bi-mortarboard-fill"></i></div>
+            <div>
+              <h3>Matriculation</h3>
+              <p class="edu-uni">Govt Higher Secondary School Alchori, Shigar</p>
+              <div class="edu-meta">
+                <span><i class="bi bi-calendar3"></i> 28 June 2022</span>
+                <span><i class="bi bi-award"></i> Grade: A+</span>
+                <span><i class="bi bi-trophy"></i> 2nd Position in Class</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">03 / Skills</span>
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="card-glass skill-card h-100">
+            <h3><i class="bi bi-code-slash"></i> Programming Languages</h3>
+            <ul class="tag-list"><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li><li>Kotlin</li></ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="card-glass skill-card h-100">
+            <h3><i class="bi bi-window-desktop"></i> Frontend Development</h3>
+            <ul class="tag-list"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>Tailwind CSS</li><li>React.js</li><li>Next.js</li></ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="card-glass skill-card h-100">
+            <h3><i class="bi bi-hdd-network"></i> Backend Development</h3>
+            <ul class="tag-list"><li>Python</li><li>FastAPI</li><li>REST APIs</li></ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="card-glass skill-card h-100">
+            <h3><i class="bi bi-database"></i> Databases</h3>
+            <ul class="tag-list"><li>SQL</li><li>PostgreSQL</li><li>Oracle Database</li></ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="card-glass skill-card h-100">
+            <h3><i class="bi bi-android2"></i> Android Development</h3>
+            <ul class="tag-list"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li></ul>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="card-glass skill-card h-100">
+            <h3><i class="bi bi-tools"></i> Tools &amp; Technologies</h3>
+            <ul class="tag-list"><li>Git &amp; GitHub</li><li>VS Code</li><li>Android Studio</li><li>Oracle SQL Developer</li><li>Vercel</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">04 / Projects</span>
+        <h2>Academic &amp; Personal Projects</h2>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="web" type="button">Web</button>
+        <button class="filter-btn" data-filter="mobile" type="button">Android</button>
+        <button class="filter-btn" data-filter="database" type="button">Database</button>
+        <button class="filter-btn" data-filter="app" type="button">Applications</button>
+      </div>
+
+      <div class="row g-4" id="projectGrid">
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-globe2"></i></div>
+            <div class="project-body">
+              <h3>Rah-e-Noor Main Portal</h3>
+              <p>Organization website and digital presence for the Rah-e-Noor Youth Organization.</p>
+              <ul class="tag-list small"><li>Web</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="web">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-journal-check"></i></div>
+            <div class="project-body">
+              <h3>Preparation Portal</h3>
+              <p>An educational preparation platform for students.</p>
+              <ul class="tag-list small"><li>Web</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="mobile">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-youtube"></i></div>
+            <div class="project-body">
+              <h3>YouTube Video Downloader</h3>
+              <p>Android application with a Python FastAPI backend, using yt-dlp and FFmpeg. Includes a download queue and download management.</p>
+              <ul class="tag-list small"><li>Android</li><li>Python</li><li>FastAPI</li><li>yt-dlp</li><li>FFmpeg</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="app">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-controller"></i></div>
+            <div class="project-body">
+              <h3>Hangman Game</h3>
+              <p>A programming-based interactive word-guessing game.</p>
+              <ul class="tag-list small"><li>Programming</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="app">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-bank"></i></div>
+            <div class="project-body">
+              <h3>ATM Management System</h3>
+              <p>A programming project demonstrating common ATM operations.</p>
+              <ul class="tag-list small"><li>Programming</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="app">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-person-lines-fill"></i></div>
+            <div class="project-body">
+              <h3>Address Book</h3>
+              <p>An application for managing contact information.</p>
+              <ul class="tag-list small"><li>Application</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="app database">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-people-fill"></i></div>
+            <div class="project-body">
+              <h3>Student Management System</h3>
+              <p>An application for managing student records.</p>
+              <ul class="tag-list small"><li>Application</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="app database">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-bus-front-fill"></i></div>
+            <div class="project-body">
+              <h3>Smart Bus Booking System</h3>
+              <p>A bus booking and management project.</p>
+              <ul class="tag-list small"><li>Application</li><li>Booking</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item" data-category="database">
+          <article class="project-card reveal">
+            <div class="project-thumb"><i class="bi bi-box-seam-fill"></i></div>
+            <div class="project-body">
+              <h3>Courier Management System (Courier_GO)</h3>
+              <p>Database project on Oracle Database covering customers, parcels, users, sequences, triggers, views and stored procedures.</p>
+              <ul class="tag-list small"><li>Oracle Database</li><li>SQL</li><li>Triggers</li><li>Views</li><li>Stored Procedures</li></ul>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH & PUBLICATIONS ============ -->
+  <section id="research" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">05 / Research &amp; Publications</span>
+        <h2>Research &amp; Publications</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-10 reveal">
+          <article class="card-glass project-body">
+            <span class="award-label mb-2">Analytical Research Article</span>
+            <h3>The Himalayan Paradox: A Comprehensive Analysis of Gilgit-Baltistan’s Constitutional Status and Integration into Pakistan</h3>
+            <div class="edu-meta mt-3">
+              <span><i class="bi bi-person"></i> Muhammad Saqlain</span>
+              <span><i class="bi bi-calendar3"></i> 15 December 2025</span>
+              <span><i class="bi bi-journal-text"></i> Medium</span>
+              <span><i class="bi bi-clock"></i> 16-minute read</span>
+            </div>
+            <p>An analytical study examining the historical, constitutional, geopolitical, and socio-economic dimensions of Gilgit-Baltistan's status and its integration into Pakistan, with particular attention to CPEC and regional development.</p>
+            <ul class="tag-list small mb-4" aria-label="Topics covered">
+              <li>Historical Genesis of Gilgit-Baltistan</li>
+              <li>Constitutional Status and Legal Disputes</li>
+              <li>Kashmir Connection and Geopolitics</li>
+              <li>Political Economy and CPEC</li>
+              <li>Constitutional Integration and the Way Forward</li>
+            </ul>
+            <div>
+              <a class="btn btn-accent" href="https://medium.com/@muhammadsaqlain522932/cpecthe-himalayan-paradox-a-comprehensive-analysis-of-gilgit-baltistans-constitutional-status-and-af9d98bbba2e" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right me-2"></i>Read Article
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">06 / Experience</span>
+        <h2>Experience &amp; Activities</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="bi bi-code-square"></i></div>
+          <div class="card-glass">
+            <p class="timeline-date">September 2026 – Present</p>
+            <h3>Founder &amp; Developer</h3>
+            <p class="timeline-org">Video Downloader</p>
+            <p class="timeline-description">Built and deployed a web-based video downloader application, handling its development, deployment, and ongoing improvements.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="bi bi-megaphone"></i></div>
+          <div class="card-glass">
+            <p class="timeline-date">4 Months · Present</p>
+            <h3>Media Head &amp; Founding Member</h3>
+            <p class="timeline-org">Rah-e-Noor Youth Organization</p>
+            <p class="timeline-description">As Media Head and Founding Member, contributed to the organization's initial development and helped establish its digital presence. Separately, supported ongoing website maintenance, updates, and improvements.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="bi bi-terminal"></i></div>
+          <div class="card-glass">
+            <p class="timeline-date">January 2026 – Present</p>
+            <h3>Junior Developer / Coding Tasks</h3>
+            <p class="timeline-org">Independent Practice</p>
+            <p class="timeline-description">Solved programming problems using Python to strengthen logic-building and debugging; practiced Data Structures and Algorithms; and developed small projects and scripts to automate basic tasks.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="bi bi-code-slash"></i></div>
+          <div class="card-glass">
+            <p class="timeline-date">April 2026 – May 2026</p>
+            <h3>Python Programming Intern</h3>
+            <p class="timeline-org">CodeAlpha</p>
+            <p class="timeline-description">Built a command-line Hangman game while practising loops, functions, lists and conditionals.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="bi bi-briefcase"></i></div>
+          <div class="card-glass">
+            <p class="timeline-date">December 2024 – Present</p>
+            <h3>Freelance Python Developer / Research Assistant</h3>
+            <p class="timeline-org">Self-employed, remote</p>
+            <p class="timeline-description">Data research and analysis with Python, Pandas and Excel, turned into structured reports with clear findings.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="bi bi-people"></i></div>
+          <div class="card-glass">
+            <p class="timeline-date">October 2024 – Present</p>
+            <h3>Lead Volunteer / Coordinator</h3>
+            <p class="timeline-org">Gilgit Baltistan Students Organization, UET Taxila</p>
+            <p class="timeline-description">Led volunteer teams across university events and community initiatives and received the Best Volunteer Award in 2025.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS & COURSES ============ -->
+  <section id="certificates" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">07 / Certificates</span>
+        <h2>Certifications &amp; Courses</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-4 reveal">
+          <article class="card-glass certificate-card h-100">
+            <i class="bi bi-patch-check-fill certificate-icon" aria-hidden="true"></i>
+            <span class="award-label">Certificate of Participation</span>
+            <h3>Certificate of Participation</h3>
+            <p class="certificate-issuer">Environmental &amp; Horticultural Society, UET Taxila</p>
+            <p class="certificate-date">Jan 04, 2026</p>
+            <p>Certificate of participation in the webinar “Invisible Enemies: The Smog-Super Flu Connection.”</p>
+            <a class="btn btn-outline-accent mt-auto align-self-start" href="https://muhammadsaqlain.vercel.app/certificates/smog-super-flu-webinar.jpeg" target="_blank" rel="noopener noreferrer">View Certificate <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4 reveal">
+          <article class="card-glass certificate-card h-100">
+            <i class="bi bi-patch-check-fill certificate-icon" aria-hidden="true"></i>
+            <span class="award-label">Certificate</span>
+            <h3>Python Programming (Level 7)</h3>
+            <p class="certificate-issuer">Cambridge International</p>
+            <p class="certificate-date">Nov 2025</p>
+            <p>Cambridge International record of learning and achievement for Level 7 Python.</p>
+            <a class="btn btn-outline-accent mt-auto align-self-start" href="https://muhammadsaqlain.vercel.app/certificates/thumbs/python-level-7-cambridge.webp" target="_blank" rel="noopener noreferrer">View Certificate <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4 reveal">
+          <article class="card-glass certificate-card h-100">
+            <i class="bi bi-patch-check-fill certificate-icon" aria-hidden="true"></i>
+            <span class="award-label">Certificate</span>
+            <h3>Machine Learning Certification</h3>
+            <p class="certificate-issuer">UniAthena</p>
+            <p class="certificate-date">Dec 2025</p>
+            <p class="certificate-status">Certificate Coming Soon</p>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4 reveal">
+          <article class="card-glass certificate-card h-100">
+            <i class="bi bi-patch-check-fill certificate-icon" aria-hidden="true"></i>
+            <span class="award-label">Project Certificate</span>
+            <h3>Excel for Beginners: Introduction to Spreadsheets</h3>
+            <p class="certificate-issuer">Coursera Project Network / Coursera</p>
+            <p class="certificate-date">Jan 2025</p>
+            <p>Coursera Project Network certificate for an Excel fundamentals project.</p>
+            <a class="btn btn-outline-accent mt-auto align-self-start" href="https://muhammadsaqlain.vercel.app/certificates/thumbs/excel-for-beginners.webp" target="_blank" rel="noopener noreferrer">View Certificate <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4 reveal">
+          <article class="card-glass certificate-card h-100">
+            <i class="bi bi-patch-check-fill certificate-icon" aria-hidden="true"></i>
+            <span class="award-label">Project Certificate</span>
+            <h3>Getting Started with Microsoft Word</h3>
+            <p class="certificate-issuer">Coursera Project Network / Coursera</p>
+            <p class="certificate-date">Jan 2025</p>
+            <p>Coursera Project Network certificate for a Microsoft Word project.</p>
+            <a class="btn btn-outline-accent mt-auto align-self-start" href="https://muhammadsaqlain.vercel.app/certificates/thumbs/getting-started-microsoft-word.webp" target="_blank" rel="noopener noreferrer">View Certificate <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4 reveal">
+          <article class="card-glass certificate-card h-100">
+            <i class="bi bi-patch-check-fill certificate-icon" aria-hidden="true"></i>
+            <span class="award-label">Project Certificate</span>
+            <h3>Introduction to C++ Programming: Build a Calculator</h3>
+            <p class="certificate-issuer">Coursera Project Network / Coursera</p>
+            <p class="certificate-date">Jan 2025</p>
+            <p>Coursera Project Network certificate for a C++ calculator project.</p>
+            <a class="btn btn-outline-accent mt-auto align-self-start" href="https://muhammadsaqlain.vercel.app/certificates/thumbs/introduction-to-cpp.webp" target="_blank" rel="noopener noreferrer">View Certificate <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4 reveal">
+          <article class="card-glass certificate-card h-100">
+            <i class="bi bi-patch-check-fill certificate-icon" aria-hidden="true"></i>
+            <span class="award-label">Course Certificate</span>
+            <h3>Introduction to Java</h3>
+            <p class="certificate-issuer">LearnQuest / Coursera</p>
+            <p class="certificate-date">Mar 2025</p>
+            <p>Coursera course certificate for introductory Java programming.</p>
+            <a class="btn btn-outline-accent mt-auto align-self-start" href="https://muhammadsaqlain.vercel.app/certificates/thumbs/introduction-to-java.webp" target="_blank" rel="noopener noreferrer">View Certificate <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AWARDS & ACHIEVEMENTS ============ -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">08 / Awards</span>
+        <h2>Awards &amp; Achievements</h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-5 reveal">
+          <article class="card-glass award h-100">
+            <div class="award-icon"><i class="bi bi-trophy-fill" aria-hidden="true"></i></div>
+            <span class="award-label">Volunteer Award</span>
+            <h3>Best Volunteer of the Year</h3>
+            <p class="award-organization">Gilgit Baltistan Student Organization, UET Taxila</p>
+            <p class="award-date">2025</p>
+            <p class="award-description">Recognized for outstanding leadership, teamwork, coordination, and contribution to university-level events and activities.</p>
+            <a class="btn btn-outline-accent mt-3" href="https://muhammadsaqlain.vercel.app/certificates/best-volunteer-award.jpeg" target="_blank" rel="noopener noreferrer">View Document <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-5 reveal">
+          <article class="card-glass award h-100">
+            <div class="award-icon"><i class="bi bi-award-fill" aria-hidden="true"></i></div>
+            <span class="award-label">Academic Award</span>
+            <h3>Academic Excellence &mdash; HSSC</h3>
+            <p class="award-organization">Public School and College, Skardu</p>
+            <p class="award-date">Oct 2024</p>
+            <p class="award-description">Recognized for securing 1st Position in class during HSSC, demonstrating strong academic performance and analytical ability.</p>
+            <a class="btn btn-outline-accent mt-3" href="https://muhammadsaqlain.vercel.app/certificates/hssc.png" target="_blank" rel="noopener noreferrer">View Document <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">09 / Contact</span>
+        <h2>Get in Touch</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="card-glass contact-card text-center">
+            <p class="lead-text mb-4">
+              I'm always happy to talk about software, projects and new opportunities.
+              You can see more of my work on my main portfolio.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+              <a class="btn btn-accent btn-lg" href="https://muhammadsaqlain.vercel.app/" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-box-arrow-up-right me-2"></i>Visit My Portfolio
+              </a>
+            </div>
+            <!--
+              To add more contact options, put real links here, e.g.:
+              <a class="contact-link" href="mailto:YOUR_EMAIL">Email</a>
+              <a class="contact-link" href="https://github.com/YOUR_USERNAME">GitHub</a>
+              <a class="contact-link" href="https://www.linkedin.com/in/YOUR_PROFILE">LinkedIn</a>
+            -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; <span id="year">2026</span> Muhammad Saqlain. All rights reserved.</p>
+      <p class="mb-0 footer-note">BS Software Engineering, UET Taxila</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
