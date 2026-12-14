@@ -265,7 +265,25 @@ p { color: var(--muted); }
 
 /* Contact */
 .contact-card { padding: 2.6rem 1.8rem; }
-.contact-link { margin: 0 0.6rem; }
+.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; }
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--surface-border);
+  border-radius: 0.65rem;
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+.contact-link:hover, .contact-link:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--surface);
+  transform: translateY(-2px);
+}
+.contact-link i { font-size: 1.1rem; }
 
 /* Footer */
 .footer { padding: 1.8rem 0; border-top: 1px solid var(--surface-border); font-size: 0.9rem; }
